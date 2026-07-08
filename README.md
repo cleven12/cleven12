@@ -25,12 +25,12 @@
 class Cleven:
     def __init__(self):
         self.role     = "Backend & AI Engineer"
-        self.study    = "CS Major @ Mwenge Catholic University (final year)"
+        self.study    = "CS Major @ MWECAU"
         self.founder  = "Xenohuru — open-source Tanzania tourism API"
         self.role_2   = "ICT Club Project Manager"
         self.focus    = ["REST APIs", "booking systems", "RAG chatbots", "payments"]
         self.location = "Kilimanjaro, Tanzania 🇹🇿"
-        self.mantra   = "Automate the repetitive. Give people their time back."
+        self.mantra   = "Automate the repetitive. Harnessing Underated Humanity."
 ```
 
 I'm a CS student who builds backend systems and AI tools for real people and small businesses — the kind of software that automates the boring parts and frees people up to do better work.
