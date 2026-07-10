@@ -33,7 +33,7 @@ class Cleven:
         self.mantra   = "Automate the repetitive. Harnessing Underated Humanity."
 ```
 
-I'm a CS student who builds backend systems and AI tools for real people and small businesses — the kind of software that automates the boring parts and frees people up to do better work.
+
 
 ---
 
@@ -79,6 +79,6 @@ I'm a CS student who builds backend systems and AI tools for real people and sma
 
 ***"Break first, analyze later."***
 
-<sub>📍 Kilimanjaro, Tanzania · 💼 Open to remote work · 📧 clevengodsontech@gmail.com</sub>
+<sub>Contact me on clevengodsontech@gmail.com</sub>
 
 </div>
