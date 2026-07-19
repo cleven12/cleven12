@@ -26,7 +26,6 @@ class Cleven:
     def __init__(self):
         self.role     = "Backend & AI Engineer"
         self.study    = "CS Major @ MWECAU"
-        self.founder  = "Xenohuru — open-source Tanzania tourism API"
         self.role_2   = "ICT Club Project Manager"
         self.focus    = ["REST APIs", "booking systems", "RAG chatbots", "payments"]
         self.location = "Kilimanjaro, Tanzania 🇹🇿"
