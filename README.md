@@ -1,83 +1,58 @@
 <div align="center">
 
-<a href="https://clevengodson.online/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Cleven;Backend+%26+AI+Engineer;CS+Major;Break+first%2C+analyze+later." alt="typing" />
-</a>
+<!-- <img src="" width="110" style="border-radius: 50%;" alt="Cleven" /> -->
 
-### Backend & AI Engineer · CS Major
+### Hi there, I'm Cleven
 
-*Building reliable web apps, REST APIs, booking systems & AI-powered tools for businesses worldwide.*
+**Backend & AI Engineer · CS Major · Tanzania 🇹🇿**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-clevengodson.online-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7)](https://clevengodson.online/)
+![Visitors](https://komarev.com/ghpvc/?username=cleven12&style=flat&color=7AA2F7)
 &nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=cleven12&style=for-the-badge&color=7AA2F7)
-&nbsp;
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Remote-1A1B27?style=for-the-badge&logo=statuspage&logoColor=9ECE6A)
 [![committers.top](https://user-badge.committers.top/tanzania/cleven12.svg)](https://committers.top/tanzania/cleven12)
-
-</div>
-
----
-
-### 👨‍💻 About Me
-
-```python
-class Cleven:
-    def __init__(self):
-        self.role     = "Backend & AI Engineer"
-        self.study    = "CS Major @ MWECAU"
-        self.role_2   = "Former ICT Club PM"
-        self.focus    = ["REST APIs", "booking systems", "RAG chatbots", "payments"]
-        self.location = "Kilimanjaro, Tanzania 🇹🇿"
-        self.mantra   = "Automate the repetitive. Harnessing Underated Humanity."
-```
-
-
-
----
-
-
-### 🛠️ Tech Stack
-
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=7AA2F7) ![JavaScript](https://img.shields.io/badge/JavaScript-1A1B27?style=flat-square&logo=javascript&logoColor=7AA2F7) ![Bash](https://img.shields.io/badge/Bash-1A1B27?style=flat-square&logo=gnubash&logoColor=7AA2F7) ![SQL](https://img.shields.io/badge/SQL-1A1B27?style=flat-square&logo=postgresql&logoColor=7AA2F7) |
-| **Backend & AI** | ![Django](https://img.shields.io/badge/Django-1A1B27?style=flat-square&logo=django&logoColor=7AA2F7) ![Flask](https://img.shields.io/badge/Flask-1A1B27?style=flat-square&logo=flask&logoColor=7AA2F7) ![LangChain](https://img.shields.io/badge/LangChain-1A1B27?style=flat-square&logo=chainlink&logoColor=7AA2F7) ![RAG](https://img.shields.io/badge/RAG-1A1B27?style=flat-square&logoColor=7AA2F7) ![Claude](https://img.shields.io/badge/Claude_API-1A1B27?style=flat-square&logo=anthropic&logoColor=7AA2F7) ![Gemini](https://img.shields.io/badge/Gemini-1A1B27?style=flat-square&logo=googlegemini&logoColor=7AA2F7) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1A1B27?style=flat-square&logo=postgresql&logoColor=7AA2F7) ![MySQL](https://img.shields.io/badge/MySQL-1A1B27?style=flat-square&logo=mysql&logoColor=7AA2F7) ![Redis](https://img.shields.io/badge/Redis-1A1B27?style=flat-square&logo=redis&logoColor=7AA2F7) ![ChromaDB](https://img.shields.io/badge/ChromaDB-1A1B27?style=flat-square&logoColor=7AA2F7) ![Qdrant](https://img.shields.io/badge/Qdrant-1A1B27?style=flat-square&logoColor=7AA2F7) |
-| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-1A1B27?style=flat-square&logo=docker&logoColor=7AA2F7) ![Nginx](https://img.shields.io/badge/Nginx-1A1B27?style=flat-square&logo=nginx&logoColor=7AA2F7) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1A1B27?style=flat-square&logo=githubactions&logoColor=7AA2F7) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-1A1B27?style=flat-square&logo=digitalocean&logoColor=7AA2F7) |
-| **Security & OS** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1A1B27?style=flat-square&logo=kalilinux&logoColor=7AA2F7) ![Linux](https://img.shields.io/badge/Linux-1A1B27?style=flat-square&logo=linux&logoColor=7AA2F7) ![SSL/TLS](https://img.shields.io/badge/SSL%2FTLS-1A1B27?style=flat-square&logo=letsencrypt&logoColor=7AA2F7) |
-| **Payments** | ![Stripe](https://img.shields.io/badge/Stripe-1A1B27?style=flat-square&logo=stripe&logoColor=7AA2F7) ![PayPal](https://img.shields.io/badge/PayPal-1A1B27?style=flat-square&logo=paypal&logoColor=7AA2F7) ![Pesapal](https://img.shields.io/badge/Pesapal-1A1B27?style=flat-square&logoColor=7AA2F7) ![DPO Pay](https://img.shields.io/badge/DPO_Pay-1A1B27?style=flat-square&logoColor=7AA2F7) |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=cleven12&show_icons=true&hide_border=true&theme=tokyonight&count_private=true)
-![Streak](https://streak-stats.demolab.com?user=cleven12&hide_border=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cleven12&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
-
-</div>
-
----
-
-<div align="center">
-
-### 🔗 Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7)](https://clevengodson.online/)
-[![Email](https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=7AA2F7)](mailto:clevengodsontech@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7)](https://linkedin.com/in/cleven-godson-0140b1355)
-[![X](https://img.shields.io/badge/X-1A1B27?style=for-the-badge&logo=x&logoColor=7AA2F7)](https://x.com/cleven02)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1A1B27?style=for-the-badge&logo=fiverr&logoColor=7AA2F7)](https://www.fiverr.com/cleve_05)
-[![Blog](https://img.shields.io/badge/TechTour-1A1B27?style=for-the-badge&logo=rss&logoColor=7AA2F7)](https://techtravel.clevengodson.online)
 
 <br>
 
-***"Break first, analyze later."***
-
-<sub>Contact me on clevengodsontech@gmail.com</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="28" height="28" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="28" height="28" alt="Rust" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="28" height="28" alt="C++" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="28" height="28" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="28" height="28" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="28" height="28" alt="PHP" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="28" height="28" alt="Django" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="28" height="28" alt="Flask" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="28" height="28" alt="FastAPI" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="28" height="28" alt="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="28" height="28" alt="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="28" height="28" alt="MySQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="28" height="28" alt="Redis" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="28" height="28" alt="Nginx" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="28" height="28" alt="Linux" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="28" height="28" alt="GitHub Actions" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/langchain/langchain-original.svg" width="28" height="28" alt="LangChain" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/huggingface/huggingface-original.svg" width="28" height="28" alt="Hugging Face" />
 
 </div>
+
+---
+
+👋 **Hello!**
+
+I'm a software engineer and AI developer. I build tools that solve real problems, mostly for the **tourism and travel industry across Africa**, where I partner with OTAs to create reliable infrastructure.
+
+Most of my projects sit in the **70% success range** — not always massive in scale, but built with the **right tool for the right problem**. From development to production, I care about **SEO, performance metrics, and the UI/UX details** that actually help pages rank higher. I work with **Claude API, LangChain, and RAG systems** for AI engineering, and I ship code in **Python, Rust, C++, JavaScript/TypeScript, PHP, and SQL**. On the ops side, I run **Debian/Linux, Docker, Nginx, and full DevOps pipelines**.
+
+**My repos** — if you find any tool useful, please ⭐ star it. Try it out for your workflow; if it boosts productivity, that is the goal. If you hit a bug or have an idea, **open an issue** so we can fix and improve it together.
+
+**Open to:** contributing to your project — testing, architecture advice, scalability reviews, or tech partnerships. I am looking to build **valuable, lasting deliverables**. Not rapid vibe-coded products built just to chase a payout.
+
+📍 **Kilimanjaro, Tanzania**  
+🌐 **Portfolio:** [clevengodson.online](https://clevengodson.online/)  
+💬 **WhatsApp:** *reach me directly for anything urgent*  
+📧 **Email:** clevengodsontech@gmail.com
+
+---
+
+> *"Break first, analyze later."*
+
+*Thank you for visiting my page ❤️*
