@@ -4,7 +4,7 @@
 
 ### Hi there, I'm Cleven
 
-**Backend & AI Engineer · CS Major · Tanzania 🇹🇿**
+**CS Major · Tanzania 🇹🇿**
 
 ![Visitors](https://komarev.com/ghpvc/?username=cleven12&style=flat&color=7AA2F7)
 &nbsp;
@@ -38,7 +38,7 @@
 
 👋 **Hello!**
 
-I'm a software engineer and AI developer. I build tools that solve real problems, mostly for the **tourism and travel industry across Africa**, where I partner with OTAs to create reliable infrastructure.
+I'm a **Cleven**. I focus on solve problemst that live onver decay ago with engineering principles and algorithm, mostly for the **tourism and travel industry across Africa**.
 
 Most of my projects sit in the **70% success range** — not always massive in scale, but built with the **right tool for the right problem**. From development to production, I care about **SEO, performance metrics, and the UI/UX details** that actually help pages rank higher. I work with **Claude API, LangChain, and RAG systems** for AI engineering, and I ship code in **Python, Rust, C++, JavaScript/TypeScript, PHP, and SQL**. On the ops side, I run **Debian/Linux, Docker, Nginx, and full DevOps pipelines**.
 
