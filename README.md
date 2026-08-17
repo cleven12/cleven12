@@ -53,7 +53,7 @@ Most of my projects sit in the **70% success range** — not always massive in s
 
 📍 **Kilimanjaro, Tanzania**  
 🌐 **Portfolio:** [clevengodson.online](https://clevengodson.online/)  
-💬 **WhatsApp:** *reach me directly for anything urgent*  
+💬 **WhatsApp:** <a href="https://wa.me/255692654000?text=Hello%20Cleven%2C%20I%27d%20like%20to%20get%20in%20touch.">+255692654000</a>  
 📧 **Email:** clevengodsontech@gmail.com
 
 ---
