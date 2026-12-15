@@ -8,7 +8,6 @@
 
 ![Visitors](https://komarev.com/ghpvc/?username=cleven12&style=flat&color=7AA2F7)
 &nbsp;
-[![committers.top](https://user-badge.committers.top/tanzania/cleven12.svg)](https://committers.top/tanzania/cleven12)
 
 <br>
 
